@@ -6,3 +6,9 @@ This task provides system administrators with tools to search, approve, suspend,
 This task involves creating registration and secure login authentication for four distinct user roles: Households, Waste Collection Teams, Recycling Businesses, and System Administrators. Users can create accounts with encrypted passwords and are redirected to their respective dashboards upon login.
 **Status: Implemented**
 
+## T-02 : Role-Based Access Control (RBAC)
+This task implements role-based access control across all system modules and routes. It ensures that each user group can only view and interact with features relevant to their assigned permissions.
+This task implements role-based access control across all system modules and routes. It ensures that each user group can only view and interact with features relevant to their assigned permissions.
+This task implements role-based access control across all system modules and routes. It ensures that each user group can only view and interact with features relevant to their assigned permissions.
+**status: Implemented**
+
