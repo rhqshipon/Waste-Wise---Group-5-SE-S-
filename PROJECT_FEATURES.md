@@ -28,3 +28,7 @@ Compliance) This task builds a centralized analytics dashboard displaying city-w
 This task implements a pickup scheduling interface that lets household users choose preferred collection dates and time slots for their reported waste. Once submitted, the system saves the booking and displays a confirmation notice.
 **Status: Implemented**
 
+
+## T08 OnSite Sorting Verification & Pickup Completion
+This task provides a field confirmation workflow allowing drivers to verify whether recyclable waste has been properly separated on-site before marking a pickup as completed. Confirming completion updates the pickup status and triggers household reward calculation.
+**Status: implemented**
