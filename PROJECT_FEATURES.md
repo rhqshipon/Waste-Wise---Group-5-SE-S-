@@ -12,3 +12,5 @@ This task implements role-based access control across all system modules and rou
 This task implements role-based access control across all system modules and routes. It ensures that each user group can only view and interact with features relevant to their assigned permissions.
 **status: Implemented**
 
+T08 OnSite Sorting Verification & Pickup Completion
+T08 OnSite Sorting Verification & Pickup Completion
