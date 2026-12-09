@@ -28,3 +28,7 @@ Compliance) This task builds a centralized analytics dashboard displaying city-w
 ## T08 OnSite Sorting Verification & Pickup Completion
 This task provides a field confirmation workflow allowing drivers to verify whether recyclable waste has been properly separated on-site before marking a pickup as completed. Confirming completion updates the pickup status and triggers household reward calculation.
 **Status: implemented**
+Joabyer added branch
+
+
+
