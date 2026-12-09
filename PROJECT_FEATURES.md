@@ -24,3 +24,7 @@ This task creates an interactive waste reporting form allowing households to rep
 ## T-17: Admin City-Wide Waste & Recycling Analytics Dashboard
 Compliance) This task builds a centralized analytics dashboard displaying city-wide waste generation statistics and recycling rates. It gives administrators an overall view of platform activity to support data-driven decisions.
 **Status: Implemented**
+## T-05: Household Pickup Scheduling System
+This task implements a pickup scheduling interface that lets household users choose preferred collection dates and time slots for their reported waste. Once submitted, the system saves the booking and displays a confirmation notice.
+**Status: Implemented**
+
