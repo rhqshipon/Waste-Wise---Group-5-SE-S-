@@ -24,3 +24,7 @@ This task creates an interactive waste reporting form allowing households to rep
 ## T-17: Admin City-Wide Waste & Recycling Analytics Dashboard
 Compliance) This task builds a centralized analytics dashboard displaying city-wide waste generation statistics and recycling rates. It gives administrators an overall view of platform activity to support data-driven decisions.
 **Status: Implemented**
+
+## T08 OnSite Sorting Verification & Pickup Completion
+This task provides a field confirmation workflow allowing drivers to verify whether recyclable waste has been properly separated on-site before marking a pickup as completed. Confirming completion updates the pickup status and triggers household reward calculation.
+**Status: implemented**
