@@ -32,3 +32,6 @@ This task implements a pickup scheduling interface that lets household users cho
 ## T08 OnSite Sorting Verification & Pickup Completion
 This task provides a field confirmation workflow allowing drivers to verify whether recyclable waste has been properly separated on-site before marking a pickup as completed. Confirming completion updates the pickup status and triggers household reward calculation.
 **Status: implemented**
+
+
+this line is unique to afrin
