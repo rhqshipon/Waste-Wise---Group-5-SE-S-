@@ -35,3 +35,7 @@ This task provides a field confirmation workflow allowing drivers to verify whet
 
 dec9 3:19 robiul
 
+## T-10: Automated Recycling Reward Point Calculation
+This taskS implements automated reward point calculation for households that properly separate recyclable materials such as plastic, glass, and paper. Points are credited to the user's account once the collector verifies the sorted waste.
+**status Implemeted** TIME:3.00
+
