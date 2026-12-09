@@ -22,3 +22,4 @@ LICENSE PROJECT_FEATURES.md README.md
 This task creates an interactive waste reporting form allowing households to report accumulated waste by selecting the waste category and pinning their GPS location. It ensures collection teams receive accurate location data and waste details.
 **Status: Implemented**
 
+ADD THE FILE
