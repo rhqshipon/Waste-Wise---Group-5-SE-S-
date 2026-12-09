@@ -23,3 +23,7 @@ This task creates an interactive waste reporting form allowing households to rep
 **Status: Implemented**
 
 ADD THE FILE
+## T-09: Automated Collection Route Optimization Engine
+This task develops an automated route optimization engine that calculates this shortest and most fuel-efficient collection path based on current pickup volume. It displays ordered waypoints on the collector's map to save time and fuel.
+**status Implemented**
+
