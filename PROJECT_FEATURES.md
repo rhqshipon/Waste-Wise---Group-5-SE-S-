@@ -12,6 +12,11 @@ This task implements role-based access control across all system modules and rou
 This task implements role-based access control across all system modules and routes. It ensures that each user group can only view and interact with features relevant to their assigned permissions.
 **status: Implemented**
 
+
+ ## T-03: User Profile & Verification Management
+This task builds the user profile management module where users can view and update their residential address and contact details. It also displays the account's current verification status.
+**status : Implemented**
+LICENSE PROJECT_FEATURES.md README.md
 ## T-04: Household Waste Reporting Form with GPS
 This task creates an interactive waste reporting form allowing households to report accumulated waste by selecting the waste category and pinning their GPS location. It ensures collection teams receive accurate location data and waste details.
 **Status: Implemented**
