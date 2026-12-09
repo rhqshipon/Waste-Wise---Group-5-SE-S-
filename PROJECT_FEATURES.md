@@ -12,6 +12,7 @@ This task implements role-based access control across all system modules and rou
 This task implements role-based access control across all system modules and routes. It ensures that each user group can only view and interact with features relevant to their assigned permissions.
 **status: Implemented**
 
+## T-12:Recycling History Log & Achievement Badges 
 
  ## T-03: User Profile & Verification Management
 This task builds the user profile management module where users can view and update their residential address and contact details. It also displays the account's current verification status.
