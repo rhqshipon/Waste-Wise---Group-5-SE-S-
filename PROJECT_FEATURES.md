@@ -43,4 +43,3 @@ dec9 3:19 robiul
 This taskS implements automated reward point calculation for households that properly separate recyclable materials such as plastic, glass, and paper. Points are credited to the user's account once the collector verifies the sorted waste.
 **status Implemeted** TIME:3.00
 >>>>>>> origin/dev
-
