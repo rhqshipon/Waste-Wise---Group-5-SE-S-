@@ -44,3 +44,6 @@ This taskS implements automated reward point calculation for households that pro
 **status Implemeted** TIME:3.00
 >>>>>>> origin/dev
 
+## T-17: User Profile Management
+This task allows users to view and update their profile information, including name, email, and phone number.
+**Status: In Progress**
