@@ -43,3 +43,7 @@ dec9 3:19 robiul
 This taskS implements automated reward point calculation for households that properly separate recyclable materials such as plastic, glass, and paper. Points are credited to the user's account once the collector verifies the sorted waste.
 **status Implemeted** TIME:3.00
 >>>>>>> origin/dev
+
+## T-17: User Profile Management
+This task allows users to view and update their profile information, including name, email, and phone number.
+**Status: In Progress**
