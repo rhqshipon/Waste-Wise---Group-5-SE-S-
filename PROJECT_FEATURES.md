@@ -1,3 +1,6 @@
+# Implemented Features
+
+
 ## T-16: Admin Multi-Role User Management
 This task provides system administrators with tools to search, approve, suspend, or audit accounts across all user groups. It allows admins to verify recycling partners and remove fraudulent or abusive accounts.
 **Status: Implemented**
@@ -24,6 +27,7 @@ This task creates an interactive waste reporting form allowing households to rep
 ## T-17: Admin City-Wide Waste & Recycling Analytics Dashboard
 Compliance) This task builds a centralized analytics dashboard displaying city-wide waste generation statistics and recycling rates. It gives administrators an overall view of platform activity to support data-driven decisions.
 **Status: Implemented**
+
 ## T-05: Household Pickup Scheduling System
 This task implements a pickup scheduling interface that lets household users choose preferred collection dates and time slots for their reported waste. Once submitted, the system saves the booking and displays a confirmation notice.
 **Status: Implemented**
@@ -36,13 +40,12 @@ This task provides a field confirmation workflow allowing drivers to verify whet
 Joabyer added branch
 
 
-
 dec9 3:19 robiul
 
 ## T-10: Automated Recycling Reward Point Calculation
 This taskS implements automated reward point calculation for households that properly separate recyclable materials such as plastic, glass, and paper. Points are credited to the user's account once the collector verifies the sorted waste.
 **status Implemeted** TIME:3.00
->>>>>>> origin/dev
+
 
 ## T-17: User Profile Management
 This task allows users to view and update their profile information, including name, email, and phone number.
