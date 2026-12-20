@@ -52,3 +52,7 @@ This task allows users to view and update their profile information, including n
 This task adds a real-time tracking view on the Household Dashboard showing the live status of each scheduled pickup. Users can monitor whether their request is currently Pending, Assigned, or Collected.
 **Status: Implemented**
 
+## T-11: Digital Reward Wallet & Bonus Redemption
+This task creates a digital wallet interface where households can check their earned reward point balance. Users can redeem accumulated points for vouchers or municipal discounts directly through the platform.  
+**status Implementd**
+ 
