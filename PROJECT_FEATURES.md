@@ -48,3 +48,7 @@ This taskS implements automated reward point calculation for households that pro
 This task allows users to view and update their profile information, including name, email, and phone number.
 **Status: In Progress**
 10 dec 2026 11:32
+## T-06: Real-Time Pickup Status Tracking 
+This task adds a real-time tracking view on the Household Dashboard showing the live status of each scheduled pickup. Users can monitor whether their request is currently Pending, Assigned, or Collected.
+**Status: Implemented**
+
